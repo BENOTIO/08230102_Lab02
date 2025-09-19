@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Benita Sharma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="logo">My Portfolio</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#" onclick="showSection('home')">Home</a></li>
+        <li><a href="#" onclick="showSection('about')">About Me</a></li>
+        <li><a href="#" onclick="showSection('education')">Education</a></li>
+        <li><a href="#" onclick="showSection('skills')">Skills</a></li>
+        <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sections -->
+<main>
+  <!-- Home / Intro Section -->
+  <section id="home" class="section">
+    <div class="hero">
+      <div class="hero-image floating">
+        <img src="first.jpg" alt="Benita Sharma">
+      </div>
+      <div class="hero-text">
+        <h2 class="greeting">👋 Greeting! <br> 🌸 Welcome to my page 🌸</h2>
+        <h1>BENITA <br> SHARMA</h1>
+        <p>B.Ed ICT Student | Future ICT Teacher</p>
+        <div class="buttons">
+          <a href="#" onclick="showSection('projects')" class="btn">See Projects</a>
+          <a href="#" onclick="showSection('contact')" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+    <!-- About Section -->
+<section id="about" class="section hidden">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <div class="about-image floating">
+      <img src="second.jpg" alt="Benita Sharma">
+    </div>
+    <div class="about-text">
+      <h3 class="tagline floating-text">“Fostering Digital Skills for a Connected World”</h3>
+      <p>
+        Hello! My name is <strong>Benita Sharma</strong>. I am pursuing a 
+        Bachelor of Education in ICT at Samtse College of Education. 
+        I am passionate about using technology in teaching and believe 
+        that ICT can transform learning in schools. My goal is to 
+        become an innovative ICT teacher who inspires curiosity and creativity.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Education Section -->
+<section id="education" class="section hidden">
+  <h2>Education</h2>
+  <div class="education-grid">
+    <div class="edu-card floating-text">
+      <p><strong>2023-Present</strong><br>B.Ed in ICT<br>Samtse College of Education</p>
+    </div>
+    <div class="edu-card floating-text">
+      <p><strong>2021-2022</strong><br>High School<br>Jample Higher Secondary School</p>
+    </div>
+    <div class="edu-card floating-text">
+      <p><strong>2018-2020</strong><br>Middle School<br>Tendruk Centre School</p>
+    </div>
+    <div class="edu-card floating-text">
+      <p><strong>2014-2017</strong><br>Lower School<br>Tashigang Lower Secondary School</p>
+    </div>
+    <div class="edu-card floating-text">
+      <p><strong>2010-2013</strong><br>Lower School<br>Phuentsholing Lower Secondary School</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    <!-- Skills Section -->
+<!-- Skills Section -->
+<section id="skills" class="section hidden">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">💻 HTML</div>
+    <div class="skill-card">🎨 CSS</div>
+    <div class="skill-card">🐍 Python</div>
+    <div class="skill-card">⚡ JavaScript (Basic)</div>
+    <div class="skill-card">🗄️ SQL (Basic)</div>
+    <div class="skill-card">🖌️ Adobe Photoshop</div>
+    <div class="skill-card">🗣️ Communication</div>
+    <div class="skill-card">🤝 Teamwork</div>
+    <div class="skill-card">💪 Confidence</div>
+  </div>
+</section>
+
+    <!-- Projects Section -->
+<section id="projects" class="section hidden">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <!-- Project 1 -->
+    <div class="project-card">
+      <h3>💰 Personal Financial Tracker</h3>
+      <p>A tool to track income, expenses, and savings for better money management.</p>
+      <button class="btn view-btn" onclick="openModal('project1')">View Project</button>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <h3>🎨 Adobe Photoshop Designs</h3>
+      <p>Creative posters, banners, and digital artworks designed with Photoshop.</p>
+      <button class="btn view-btn" onclick="openModal('project2')">View Project</button>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <h3>🎬 Adobe Premiere Pro Editing</h3>
+      <p>Short video edits, transitions, and storytelling using Premiere Pro.</p>
+      <button class="btn view-btn" onclick="openModal('project3')">View Project</button>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card">
+      <h3>🗄️ Database Mini-Project</h3>
+      <p>Designed a mini database project with SQL queries and ER diagrams.</p>
+      <button class="btn view-btn" onclick="openModal('project4')">View Project</button>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card">
+      <h3>🛠️ Model Developing</h3>
+      <p>Developed ICT-based learning models and prototypes for teaching.</p>
+      <button class="btn view-btn" onclick="openModal('project5')">View Project</button>
+    </div>
+  </div>
+</section>
+
+<!-- Project Modals -->
+<div id="project1" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project1')">&times;</span>
+    <h2>💰 Personal Financial Tracker</h2>
+    <p>This project helps users track income, expenses, and savings. It was developed using HTML, CSS, and Python. Features include adding expenses, categorizing them, and generating reports for better money management.</p>
+  </div>
+</div>
+
+<div id="project2" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project2')">&times;</span>
+    <h2>🎨 Adobe Photoshop Designs</h2>
+    <p>A collection of posters, banners, and digital artworks created in Adobe Photoshop. The project demonstrates creativity in digital design and visual communication.</p>
+  </div>
+</div>
+
+<div id="project3" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project3')">&times;</span>
+    <h2>🎬 Adobe Premiere Pro Editing</h2>
+    <p>Edited short films and educational content using Adobe Premiere Pro. Includes video transitions, audio balancing, and storytelling through editing.</p>
+  </div>
+</div>
+
+<div id="project4" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project4')">&times;</span>
+    <h2>🗄️ Database Mini-Project</h2>
+    <p>This project demonstrates database management basics using SQL. It includes creating tables, writing queries, and designing an ER model for a school system.</p>
+  </div>
+</div>
+
+<div id="project5" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project5')">&times;</span>
+    <h2>🛠️ Model Developing</h2>
+    <p>Developed prototypes and learning models integrating ICT in education. Designed to make teaching more interactive and innovative.</p>
+  </div>
+</div>
+
+<!-- JavaScript -->
+<script>
+  // Open Modal
+  function openModal(id) {
+    document.getElementById(id).style.display = "block";
+  }
+
+  // Close Modal
+  function closeModal(id) {
+    document.getElementById(id).style.display = "none";
+  }
+
+  // Close when clicking outside
+  window.onclick = function(event) {
+    document.querySelectorAll('.modal').forEach(modal => {
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    });
+  }
+</script>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section hidden">
+      <h2>Contact Me</h2>
+      <p>If you’d like to get in touch, you can email me directly or use the form below:</p>
+      <p><a href="mailto:benitasharma@example.com" class="btn">Email Me</a></p>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Benita Sharma </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showSection(id) {
+      // Hide all
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+
+      // Show one
+      document.getElementById(id).classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
